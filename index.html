@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch A Sketch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="select-grid">
+        <div class="title">
+            <h1>Etch A Sketch</h1>
+        </div>
+
+        <div class="sidebar">
+            <input class="input-grid" type="number" placeholder="Max value is 100" value="16" max="100">
+            <button class="set-grid-btn">New Grid</button>
+            <div class="colors">
+                <label for="is-random" class="text">
+                    Random
+                    <input class="is-random" id="is-random" type="checkbox">
+                </label>
+                <input class="color-picker" type="color">
+
+            </div>
+            <label for="eraser" class="text">
+                Eraser
+                <input class="eraser-checkbox" id="eraser" type="checkbox">
+            </label>
+        </div>
+
+    </div>
+    <div class="head-section">
+        <button class="dark-mode-btn">☀️</button>
+        <div class="container">
+        </div>
+    </div>
+    <div class="footer">
+        <label class="credit text">Yuval Goldberg 2025</label>
+    </div>
+</body>
+
+</html>

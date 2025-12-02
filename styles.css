@@ -1,0 +1,178 @@
+* {
+    transition: 0.15s;
+}
+
+:root {
+    --white-bg: #ffffff;
+    --light-sidebar: #c9c9c9;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Noto Sans', sans-serif;
+    background-color: rgb(79, 79, 79);
+
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.head-section,
+.select-grid,
+.main {
+    /* border: 2px solid red; */
+}
+
+.head-section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.select-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(54, 54, 54);
+    width: 300px;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px 400px;
+    max-width: 500px;
+    max-height: 500px;
+    border: 1px solid white;
+    flex-wrap: wrap;
+    box-shadow: 0 0 10px white;
+
+}
+
+.square-div {
+    /* border: 2px solid black; */
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+    transition: none;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    position: fixed;
+    top: 50px;
+    /* border: 2px solid red; */
+
+}
+
+.dark-mode-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 40px;
+    gap: 16px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+}
+
+label {
+    color: white;
+}
+
+button {
+    border: 2px solid white;
+    border-radius: 15px;
+    background-color: transparent;
+    color: white;
+    padding: 5px 15px;
+    transition: 0.1s;
+}
+
+input[type='number'] {
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid white;
+}
+
+input:focus {
+    outline: none;
+}
+
+.color-picker {
+    width: 50px;
+    height: 50px;
+    align-self: center;
+    border-radius: 100%;
+    border: none;
+    background-color: transparent;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.credit {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+.colors {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* DARK MODE */
+.light-mode-btns {
+    /* background-color: black !important; */
+    color: black !important;
+    border: 2px solid black;
+}
+
+.light-mode-siderbar {
+    background: var(--light-sidebar) !important;
+}
+
+.light-mode-body {
+    background-color: white !important;
+}
+
+.light-mode-text {
+    color: black !important;
+}
+
+.light-mode-grid {
+    border: 1px solid black !important;
+    box-shadow: 0 0 10px black !important;
+    background-color: transparent !important;
+}
+
+.light-mode-square {
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25) !important;
+}
+
+.light-mode-input {
+    border-bottom: 2px solid black !important;
+}
